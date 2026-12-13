@@ -4,8 +4,8 @@
   "query_method": "FIXTURES_AND_ODDS_BY_DATE_FIXTURE_ID",
   "date": "2026-12-13",
   "timezone": "Asia/Ho_Chi_Minh",
-  "started_at": "2026-12-13T10:34:26.086060+07:00",
-  "finished_at": "2026-12-13T10:34:26.314956+07:00",
+  "started_at": "2026-12-13T21:57:01.417895+07:00",
+  "finished_at": "2026-12-13T21:57:01.581166+07:00",
   "configuration": {
     "target_date": "2026-12-13",
     "max_odds_pages": 3,
