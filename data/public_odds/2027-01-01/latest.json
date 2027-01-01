@@ -4,8 +4,8 @@
   "query_method": "FIXTURES_AND_ODDS_BY_DATE_FIXTURE_ID",
   "date": "2027-01-01",
   "timezone": "Asia/Ho_Chi_Minh",
-  "started_at": "2027-01-01T03:46:07.962892+07:00",
-  "finished_at": "2027-01-01T03:46:08.173573+07:00",
+  "started_at": "2027-01-01T16:12:31.479263+07:00",
+  "finished_at": "2027-01-01T16:12:31.747001+07:00",
   "configuration": {
     "target_date": "2027-01-01",
     "max_odds_pages": 3,
